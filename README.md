@@ -2,7 +2,7 @@
 
 A beautifully styled, high-converting product landing page designed to explore detailed recipe metrics, step-by-step culinary guides, and clean interactive user-capture configurations.
 
-Live Demo: [View My Live Yogurt Page Here](https://github.io)
+Live Demo: [View My Live Yogurt Page Here]([https://github.io](https://execuassistbytr-rgb.github.io/greek-yogurt-landing-page/)
 
 ## 🎨 Structural Highlights
 - **Layout Mechanics:** Multi-column balanced layout configurations leveraging advanced `object-fit` rendering engines to match asymmetric images cleanly.
