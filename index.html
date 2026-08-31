@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Coding Journey🧑‍💻</title>
+
+    <link rel="icon" href="data:," />
+
+    <style>
+      .logo {
+        text-align: center;
+        font-family: "Georgia", serif;
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        color: #703c15;
+        margin-bottom: 15px;
+        font-weight: bold;
+      }
+
+      body {
+        background-color: #fffaf5;
+        background: linear-gradient(180deg, #fffaf5 0%, #f7eae0 100%);
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        color: #4a3b32;
+        margin: 0;
+        padding: 40px 20px;
+      }
+
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 15px;
+      }
+
+      h1 {
+        text-align: center;
+        font-family: "Georgia", serif;
+        color: #a0522d;
+        font-size: 32px;
+        margin: 0 auto;
+        margin-bottom: 35px;
+      }
+
+      h2 {
+        text-align: center;
+        border: 2px solid #703c15;
+        padding: 10px 15px;
+        font-family: "Georgia", serif;
+        font-size: 18px;
+        color: #703c15;
+        border-radius: 8px;
+        background-color: #fffdfb;
+        line-height: 1.4;
+        display: block;
+        max-width: 440px;
+        margin: 0 auto 15px;
+      }
+
+      .top-p {
+        line-height: 1.6;
+        font-size: 18px;
+        text-align: center;
+        max-width: 95%;
+        margin: 20px auto 0;
+      }
+
+      .bottom-p {
+        line-height: 1.6;
+        font-size: 18px;
+        text-align: center;
+        max-width: 95%;
+        margin: 12px auto 20px;
+      }
+
+      img {
+        display: block;
+        margin: 0 auto 30px;
+        width: 100%;
+        max-width: 480%;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(92, 61, 46, 0.12);
+      }
+
+      img {
+        transition: all 300ms ease-in-out;
+      }
+
+      img:hover {
+        transform: scale(1.02);
+        box-shadow: 0 12px 28px rgba(92, 61, 46, 0.18);
+      }
+
+      p {
+        line-height: 1.6;
+        text-align: center;
+        font-size: 24px;
+        margin: 20px auto;
+        max-width: 95%;
+      }
+
+      .learn-more {
+        color: #d97724;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 20px;
+        display: inline-block;
+        margin-top: 15px;
+        margin-bottom: 35px;
+        margin: 0.1 auto;
+        transition: all 200ms ease-in-out;
+      }
+
+      .learn-more {
+        transition: all 200ms ease-in-out;
+      }
+
+      .learn-more:hover {
+        text-decoration: underline;
+        color: #ba6218;
+      }
+
+        .gallery-row {
+        text-align: center;
+        margin: 25px auto;
+        max-width: 550px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        justify-content: center;
+      }
+
+      .gallery-thumb {
+        display: inline-block;
+        width: auto;
+        height: 140px;
+        margin: 0 1.5%;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(92, 61, 46, 0.1);
+        object-fit: cover;
+        transition: transform 200ms ease-in-out;
+        background-color: #fcf6f0;
+      }
+
+      .gallery-thumb:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 14px rgba(92, 61, 46, 0.18);
+      }
+
+      .button-box {
+        text-align: center;
+        margin: 20px 0 35px;
+      }
+
+      button {
+        display: inline-block;
+        margin: 10px;
+        background-color: #d97724;
+        border: none;
+        border-radius: 8px;
+        padding: 0;
+        box-shadow: 3px 5px 12px rgba(217, 119, 36, 0.25);
+        transition: all 200ms ease-in-out;
+        width: 180px;
+      }
+
+      button a,
+      .js-btn-text {
+        display: block;
+        color: white;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: bold;
+        padding: 12px 0;
+        text-align: center;
+      }
+
+      .interactive-btn {
+        background-color: #703c15;
+        width: 220px;
+        box-shadow: 3px 5px 15px rgba(112, 60, 21, 0.3);
+        animation: pulseButton 2s infinite ease-in-out;
+      }
+
+      button:hover {
+        background-color: #ba6218;
+        transform: translateY(-2px);
+        box-shadow: 5px 8px 16px rgba(217, 119, 36, 0.35);
+        cursor: pointer;
+      }
+
+      .interactive-btn:hover {
+        background-color: #542d10;
+        box-shadow: 5px 8px 16px rgba(112, 60, 21, 0.35);
+        cursor: pointer;
+        animation-play-state: paused;
+        transform: none;
+      }
+
+      @keyframes pulseButton {
+        0% {
+          transform: scale(1);
+          box-shadow: 3px 5px 15px rgba(112, 60, 21, 0.3);
+        }
+
+        50% {
+          transform: scale(1.05);
+          box-shadow: 5px 8px 22px rgba(112, 60, 21, 0.45);
+        }
+
+        100% {
+          transform: scale(1);
+          box-shadow: 3px 5px 15px rgba(112, 60, 21, 0.3);
+        }
+      }
+
+      .footer {
+        text-align: center;
+        margin-top: 60px;
+        padding: 25px 20px;
+        background: linear-gradient(45deg, #703c15, #d97724);
+        border-radius: 12px;
+        color: #ffffff;
+        font-size: 14px;
+        border-top: 4px solid #d97724;
+        box-shadow:
+          0 -4px 15px rgba(217, 119, 36, 0.1),
+          0 5px 15px rgba(112, 60, 21, 0.15);
+      }
+
+      .footer a {
+        color: #703c15;
+        background-color: #fff1e6;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 4px 12px;
+        margin-left: 3px;
+        border-radius: 12px;
+        display: inline-block;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 13px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        transition: all 200ms ease-in-out;
+      }
+
+      .footer a:hover {
+        background-color: #ffffff;
+        color: #d97724;
+        transform: translateY(-1px);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo">✨ Traditional Dairy Co. ✨</div>
+
+      <div class="container">
+        <h1>I love Greek Yogurt!💖</h1>
+
+        <h2>My favorite is Double Cream Greek Yogurt!😋</h2>
+
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/323/original/Yoghurt_Image.jpg?1787944232"
+        />
+
+        <p class="top-p">
+          Yogurt is a popular dairy product made by bacterial fermentation of
+          milk. The bacteria ferment the sugars in the milk and produce lactic
+          acid, which acts on milk protein to give yogurt its texture and
+          characteristic tart flavor.
+          <br />
+        
+          <a
+            href="https://en.wikipedia.org/wiki/Yogurt#:~:text=Yogurt%20(UK%3A%20%2F%CB%88j%C9%92%C9%A1%C9%99rt%2F%3B&text=is%20a%20food%20produced%20by,texture%20and%20characteristic%20tart%20flavor."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="learn-more"
+          >
+            👉 Learn more on Wikipedia
+          </a>
+        </p>
+
+       <h2>Learn how to make your own Yogurt at Home.</h2>
+
+      <div class="gallery-row">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/324/original/Homemade-Greek-Yogurt-Recipe-Steps-2026-6-Image-Template-1024x1024.jpg?1787999629"
+          alt="Step-by-step photos of the homemade yogurt making process"
+          class="gallery-thumb"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/334/original/91-28oI1ljL._AC_UF350_350_QL80_.jpg?1788009691"
+          alt="A bowl of creamy Greek yogurt topped with honey and walnuts"
+          class="gallery-thumb"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/333/original/Greek_yoghurt_Topping_Ideas.png?1788008141"
+          alt="Infographic chart with Greek yogurt breakfast and topping ideas"
+          class="gallery-thumb"
+        />
+      </div>
+
+      <hr style="border: 0; border-top: 1px solid #703c15; margin: 30px auto; max-width: 80%; opacity: 0.2;" />
+
+      <p class="bottom-p">
+        Learn How to Make Homemade Greek Yogurt, and you’ll be rewarded with
+        gorgeously thick, creamy yogurt with a wonderful, fresh flavor. DIY
+        Greek Yogurt is <strong>surprisingly easy</strong>,, and you’ll <em>love</em> saving money with
+        this kitchen staple!
+      </p>
+
+      <div class="button-box">
+        <button>
+          <a href="https://www.biggerbolderbaking.com/how-to-make-greek-yogurt/#wprm-recipe-container-61461" target="_blank">
+            Make your own Yogurt
+          </a>
+        </button>
+
+        <button>
+          <a href="https://thegourmetgreek.com" target="_blank">
+            Buy Greek Yogurt
+          </a>
+        </button>
+
+        <br />
+        <button class="interactive-btn" onclick="joinClub(event)">
+          <span class="js-btn-text">Join the Yogurt Club 🍦</span>
+        </button>
+      </div>
+
+      <p class="footer">
+        This page was built by
+        <a href="https://github.com/execuassistbytr-rgb" target="_blank">
+           Tammy Richards 👇</a>      
+      </p>    
+
+    <script>      
+    function joinClub(event) {
+     event.preventDefault();  
+
+    let likesYogurt = prompt("Do you like Greek yogurt? (yes/no)");
+  
+    if (likesYogurt && likesYogurt.toLowerCase() === "yes") {
+    
+    let name = prompt("What is your name?");
+    let email = prompt("What is your email address?");
+    let topping = prompt("What is your favorite yogurt topping? (e.g., honey, berries, nuts)");    
+  
+    if (!topping) {
+      topping = "your favorite toppings";
+    }
+    
+    alert(
+      "Thank you, " +
+      name +
+      "! ❤️ We've sent you a free yogurt starter guide to " +
+      email +
+      ". Enjoy your next bowl of Greek yogurt with " +
+      topping +
+      "!"
+    );
+    
+    } else {   
+    alert("No worries! Let us know whenever you're ready to join the club! 🍦");
+  }
+}
+
+    </script>
+  </body>
+</html>
